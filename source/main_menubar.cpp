@@ -2143,8 +2143,8 @@ void MainMenuBar::OnGotoValidPosition(wxCommandEvent &WXUNUSED(event)) {
 		return;
 	}
 
-	Editor& editor = *g_gui.GetCurrentEditor();
-	Map& map = editor.getMap();
+	Editor &editor = *g_gui.GetCurrentEditor();
+	Map &map = editor.getMap();
 
 	Position result;
 	long long count = 0;
