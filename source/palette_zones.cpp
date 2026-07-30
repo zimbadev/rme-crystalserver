@@ -255,7 +255,7 @@ void ZonesPalettePanel::OnClickExportZone(wxCommandEvent &event) {
 	decl.append_attribute("version") = "1.0";
 	pugi::xml_node zones_node = doc.append_child("zones");
 	std::unordered_map<unsigned int, std::vector<Position>> zone_positions;
-	for (MapIterator miter = map->begin(); miter != map->end(); ++miter) {
+	for (FlatMapIterator miter = map->indexedBegin(); miter != map->indexedEnd(); ++miter) {
 		Tile* tile = (*miter)->get();
 		if (!tile || tile->size() == 0) {
 			continue;

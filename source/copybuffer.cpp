@@ -260,7 +260,7 @@ void CopyBuffer::paste(Editor &editor, const Position &toPosition) {
 
 	BatchAction* batchAction = editor.createBatch(ACTION_PASTE_TILES);
 	Action* action = editor.createAction(batchAction);
-	for (MapIterator it = tiles->begin(); it != tiles->end(); ++it) {
+	for (FlatMapIterator it = tiles->indexedBegin(); it != tiles->indexedEnd(); ++it) {
 		Tile* buffer_tile = (*it)->get();
 		Position pos = buffer_tile->getPosition() - copyPos + toPosition;
 
@@ -306,7 +306,7 @@ void CopyBuffer::paste(Editor &editor, const Position &toPosition) {
 		TileList borderize_tiles;
 
 		// Go through all modified (selected) tiles (might be slow)
-		for (MapIterator it = tiles->begin(); it != tiles->end(); ++it) {
+		for (FlatMapIterator it = tiles->indexedBegin(); it != tiles->indexedEnd(); ++it) {
 			bool add_me = false; // If this tile is touched
 			Position pos = (*it)->getPosition() - copyPos + toPosition;
 			if (pos.z < rme::MapMinLayer || pos.z > rme::MapMaxLayer) {

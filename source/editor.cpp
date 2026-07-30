@@ -710,7 +710,7 @@ bool Editor::importMap(FileName filename, int import_x_offset, int import_y_offs
 
 	uint64_t tiles_merged = 0;
 	uint64_t tiles_to_import = imported_map.tilecount;
-	for (MapIterator mit = imported_map.begin(); mit != imported_map.end(); ++mit) {
+	for (FlatMapIterator mit = imported_map.indexedBegin(); mit != imported_map.indexedEnd(); ++mit) {
 		if (tiles_merged % 8092 == 0) {
 			g_gui.SetLoadDone(int(100.0 * tiles_merged / tiles_to_import));
 		}
@@ -956,7 +956,7 @@ void Editor::clearInvalidHouseTiles(bool showdialog) {
 	}
 
 	uint64_t tiles_done = 0;
-	for (MapIterator map_iter = map.begin(); map_iter != map.end(); ++map_iter) {
+	for (FlatMapIterator map_iter = map.indexedBegin(); map_iter != map.indexedEnd(); ++map_iter) {
 		if (showdialog && tiles_done % 4096 == 0) {
 			g_gui.SetLoadDone(int(tiles_done / double(map.tilecount) * 100.0));
 		}
@@ -982,7 +982,7 @@ void Editor::clearModifiedTileState(bool showdialog) {
 	}
 
 	uint64_t tiles_done = 0;
-	for (MapIterator map_iter = map.begin(); map_iter != map.end(); ++map_iter) {
+	for (FlatMapIterator map_iter = map.indexedBegin(); map_iter != map.indexedEnd(); ++map_iter) {
 		if (showdialog && tiles_done % 4096 == 0) {
 			g_gui.SetLoadDone(int(tiles_done / double(map.tilecount) * 100.0));
 		}
@@ -1409,7 +1409,7 @@ void Editor::drawInternal(Position offset, bool alt, bool dodraw) {
 		Position delta_pos = offset - Position(0x8000, 0x8000, 0x8);
 		PositionList tilestoborder;
 
-		for (MapIterator it = buffer_map->begin(); it != buffer_map->end(); ++it) {
+		for (FlatMapIterator it = buffer_map->indexedBegin(); it != buffer_map->indexedEnd(); ++it) {
 			Tile* buffer_tile = (*it)->get();
 			Position pos = buffer_tile->getPosition() + delta_pos;
 			if (!pos.isValid()) {

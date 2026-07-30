@@ -129,7 +129,7 @@ bool Map::convert(const ConversionMap &rm, bool showdialog) {
 
 	// std::ofstream conversions("converted_items.txt");
 
-	for (MapIterator miter = begin(); miter != end(); ++miter) {
+	for (FlatMapIterator miter = indexedBegin(); miter != indexedEnd(); ++miter) {
 		Tile* tile = (*miter)->get();
 		ASSERT(tile);
 
@@ -259,7 +259,7 @@ void Map::cleanInvalidTiles(bool showdialog) {
 
 	uint64_t tiles_done = 0;
 
-	for (MapIterator miter = begin(); miter != end(); ++miter) {
+	for (FlatMapIterator miter = indexedBegin(); miter != indexedEnd(); ++miter) {
 		Tile* tile = (*miter)->get();
 		ASSERT(tile);
 
@@ -294,7 +294,7 @@ void Map::cleanDeletedZones(bool showdialog) {
 
 	uint64_t tiles_done = 0;
 
-	for (MapIterator miter = begin(); miter != end(); ++miter) {
+	for (FlatMapIterator miter = indexedBegin(); miter != indexedEnd(); ++miter) {
 		Tile* tile = (*miter)->get();
 		ASSERT(tile);
 
@@ -323,7 +323,7 @@ void Map::cleanDeletedZones(bool showdialog) {
 
 Position Map::getZonePosition(unsigned int zoneId) {
 	Position pos;
-	for (MapIterator miter = begin(); miter != end(); ++miter) {
+	for (FlatMapIterator miter = indexedBegin(); miter != indexedEnd(); ++miter) {
 		Tile* tile = (*miter)->get();
 		ASSERT(tile);
 
@@ -652,7 +652,7 @@ bool Map::exportMinimap(FileName filename, int floor /*= rme::MapGroundLayer*/, 
 			minimap_colors[i] = colorFromEightBit(i).GetRGB();
 		}
 
-		for (MapIterator mit = begin(); mit != end(); ++mit) {
+		for (FlatMapIterator mit = indexedBegin(); mit != indexedEnd(); ++mit) {
 			if ((*mit)->get() == nullptr || (*mit)->empty()) {
 				continue;
 			}
@@ -684,7 +684,7 @@ bool Map::exportMinimap(FileName filename, int floor /*= rme::MapGroundLayer*/, 
 		memset(pic, 0, minimap_width * minimap_height);
 
 		int tiles_iterated = 0;
-		for (MapIterator mit = begin(); mit != end(); ++mit) {
+		for (FlatMapIterator mit = indexedBegin(); mit != indexedEnd(); ++mit) {
 			Tile* tile = (*mit)->get();
 			++tiles_iterated;
 			if (tiles_iterated % 8192 == 0 && displaydialog) {
@@ -857,8 +857,8 @@ int64_t RemoveMonstersOnMap(Map &map, bool selectedOnly) {
 	int64_t done = 0;
 	int64_t removed = 0;
 
-	MapIterator it = map.begin();
-	MapIterator end = map.end();
+	FlatMapIterator it = map.indexedBegin();
+	FlatMapIterator end = map.indexedEnd();
 
 	while (it != end) {
 		++done;
@@ -883,8 +883,8 @@ int64_t EditMonsterSpawnTime(Map &map, bool selectedOnly, int32_t spawnTime) {
 	int64_t done = 0;
 	int64_t updated = 0;
 
-	MapIterator it = map.begin();
-	MapIterator end = map.end();
+	FlatMapIterator it = map.indexedBegin();
+	FlatMapIterator end = map.indexedEnd();
 
 	while (it != end) {
 		++done;
@@ -909,8 +909,8 @@ std::pair<int64_t, std::unordered_map<std::string, int64_t>> CountMonstersOnMap(
 	int64_t total = 0;
 	std::unordered_map<std::string, int64_t> monsterCount;
 
-	MapIterator it = map.begin();
-	MapIterator end = map.end();
+	FlatMapIterator it = map.indexedBegin();
+	FlatMapIterator end = map.indexedEnd();
 
 	while (it != end) {
 		++done;

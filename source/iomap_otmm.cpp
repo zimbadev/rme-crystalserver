@@ -910,11 +910,11 @@ bool IOMapOTMM::saveMap(Map &map, NodeFileWriteHandle &f, const FileName &identi
 			// Start writing tiles
 			uint tiles_saved = 0;
 
-			MapIterator map_iterator = map.begin();
+			FlatMapIterator map_iterator = map.indexedBegin();
 
 			f.addNode(OTMM_TILE_DATA);
 			{
-				while (map_iterator != map.end()) {
+				while (map_iterator != map.indexedEnd()) {
 					// Update progressbar
 					++tiles_saved;
 					if (showdialog && tiles_saved % 8192 == 0) {

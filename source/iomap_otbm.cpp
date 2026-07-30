@@ -1080,7 +1080,7 @@ namespace {
 		maxX = std::numeric_limits<int>::min();
 		maxY = std::numeric_limits<int>::min();
 
-		for (MapIterator it = map.begin(); it != map.end(); ++it) {
+		for (FlatMapIterator it = map.indexedBegin(); it != map.indexedEnd(); ++it) {
 			Tile* tile = (*it)->get();
 			if (!tile || tile->getZ() < CyclopediaMinFloor || tile->getZ() > CyclopediaMaxFloor || !hasCyclopediaTileData(tile)) {
 				continue;
@@ -1113,7 +1113,7 @@ namespace {
 			}
 		}
 
-		for (MapIterator it = map.begin(); it != map.end(); ++it) {
+		for (FlatMapIterator it = map.indexedBegin(); it != map.indexedEnd(); ++it) {
 			Tile* tile = (*it)->get();
 			if (!tile || tile->getZ() < CyclopediaMinFloor || tile->getZ() > CyclopediaMaxFloor || !hasCyclopediaTileData(tile)) {
 				continue;
@@ -6171,7 +6171,7 @@ bool IOMapOTBM::saveMap(Map &map, NodeFileWriteHandle &f) {
 				std::vector<Tile*> tiles_to_save;
 				tiles_to_save.reserve(total_tiles);
 				uint32_t tiles_collected = 0;
-				for (MapIterator map_iterator = map.begin(); map_iterator != map.end(); ++map_iterator) {
+				for (FlatMapIterator map_iterator = map.indexedBegin(); map_iterator != map.indexedEnd(); ++map_iterator) {
 					Tile* save_tile = (*map_iterator)->get();
 					if (save_tile && save_tile->size() > 0) {
 						tiles_to_save.push_back(save_tile);
@@ -6286,7 +6286,7 @@ bool IOMapOTBM::saveMap(Map &map, NodeFileWriteHandle &f) {
 				}
 			} else {
 				TileAreaSaveState tileAreaState;
-				for (MapIterator mapIterator = map.begin(); mapIterator != map.end(); ++mapIterator) {
+				for (FlatMapIterator mapIterator = map.indexedBegin(); mapIterator != map.indexedEnd(); ++mapIterator) {
 					saveTileLocation(self, map, f, tileAreaState, *mapIterator);
 				}
 

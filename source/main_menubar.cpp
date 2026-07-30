@@ -2149,7 +2149,7 @@ void MainMenuBar::OnGotoValidPosition(wxCommandEvent &WXUNUSED(event)) {
 	Position result;
 	long long count = 0;
 
-	for (MapIterator it = map.begin(); it != map.end(); ++it) {
+	for (FlatMapIterator it = map.indexedBegin(); it != map.indexedEnd(); ++it) {
 		Tile* tile = (*it)->get();
 		if (tile && !tile->isBlocking()) {
 			++count;
@@ -2582,7 +2582,7 @@ void MainMenuBar::OnMapStatistics(wxCommandEvent &WXUNUSED(event)) {
 	double sqm_per_house = 0.0;
 	double sqm_per_town = 0.0;
 
-	for (MapIterator mit = map->begin(); mit != map->end(); ++mit) {
+	for (FlatMapIterator mit = map->indexedBegin(); mit != map->indexedEnd(); ++mit) {
 		Tile* tile = (*mit)->get();
 		if (load_counter % 8192 == 0) {
 			g_gui.SetLoadDone((unsigned int)(int64_t(load_counter) * 95ll / int64_t(map->getTileCount())));

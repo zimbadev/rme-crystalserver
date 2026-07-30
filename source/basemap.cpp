@@ -23,7 +23,8 @@
 BaseMap::BaseMap() :
 	allocator(),
 	tilecount(0),
-	root(*this) {
+	root(*this),
+	tile_index_dirty(true) {
 	////
 }
 
@@ -40,6 +41,33 @@ void BaseMap::clear(bool del) {
 	for (PositionVector::iterator pos_iter = pos_vec.begin(); pos_iter != pos_vec.end(); ++pos_iter) {
 		setTile(*pos_iter, nullptr, del);
 	}
+	invalidateTileIndex();
+}
+
+void BaseMap::buildTileIndex() {
+	if (!tile_index_dirty) {
+		return;
+	}
+	tile_index.clear();
+	tile_index.reserve(tilecount);
+
+	for (MapIterator map_iter = begin(); map_iter != end(); ++map_iter) {
+		TileLocation* loc = *map_iter;
+		if (loc && loc->get()) {
+			tile_index.push_back(loc);
+		}
+	}
+	tile_index_dirty = false;
+}
+
+FlatMapIterator BaseMap::indexedBegin() {
+	buildTileIndex();
+	return FlatMapIterator(&tile_index, 0);
+}
+
+FlatMapIterator BaseMap::indexedEnd() {
+	buildTileIndex();
+	return FlatMapIterator(&tile_index, tile_index.size());
 }
 
 void BaseMap::clearVisible(uint32_t mask) {
@@ -114,6 +142,7 @@ void BaseMap::setTile(int x, int y, int z, Tile* new_tile, bool remove) {
 	if (remove) {
 		delete old_tile;
 	}
+	invalidateTileIndex();
 }
 
 void BaseMap::setTile(const Position &position, Tile* new_tile, bool remove) {
@@ -139,6 +168,7 @@ Tile* BaseMap::swapTile(int x, int y, int z, Tile* new_tile) {
 	if (old_tile || new_tile) {
 		updateUniqueIds(old_tile, new_tile);
 	}
+	invalidateTileIndex();
 
 	return old_tile;
 }

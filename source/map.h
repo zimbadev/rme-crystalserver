@@ -203,8 +203,8 @@ private:
 
 template <typename ForeachType>
 inline void foreach_ItemOnMap(Map &map, ForeachType &foreach, bool selectedTiles) {
-	MapIterator tileiter = map.begin();
-	MapIterator end = map.end();
+	FlatMapIterator tileiter = map.indexedBegin();
+	FlatMapIterator end = map.indexedEnd();
 	long long done = 0;
 
 	while (tileiter != end) {
@@ -251,8 +251,8 @@ inline void foreach_ItemOnMap(Map &map, ForeachType &foreach, bool selectedTiles
 
 template <typename ForeachType>
 inline void foreach_TileOnMap(Map &map, ForeachType &foreach) {
-	MapIterator tileiter = map.begin();
-	MapIterator end = map.end();
+	FlatMapIterator tileiter = map.indexedBegin();
+	FlatMapIterator end = map.indexedEnd();
 	long long done = 0;
 
 	while (tileiter != end) {
@@ -263,6 +263,7 @@ inline void foreach_TileOnMap(Map &map, ForeachType &foreach) {
 
 template <typename RemoveIfType>
 inline long long remove_if_TileOnMap(Map &map, RemoveIfType &remove_if) {
+	// Remove-if requires tree iterator since it may modify the map during iteration
 	MapIterator tileiter = map.begin();
 	MapIterator end = map.end();
 	long long done = 0;
