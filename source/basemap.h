@@ -87,9 +87,10 @@ private:
 // Flat iterator over a cached tile index - much faster than tree traversal for full-map operations
 class FlatMapIterator {
 public:
-	FlatMapIterator() : index(0), tiles(nullptr) {}
+	FlatMapIterator() :
+		index(0), tiles(nullptr) { }
 	FlatMapIterator(const std::vector<TileLocation*>* _tiles, size_t _index) :
-		index(_index), tiles(_tiles) {}
+		index(_index), tiles(_tiles) { }
 
 	TileLocation* operator*() {
 		return (*tiles)[index];
@@ -177,7 +178,9 @@ protected:
 	virtual void updateUniqueIds(Tile* old_tile, Tile* new_tile) { }
 
 	void buildTileIndex();
-	void invalidateTileIndex() { tile_index_dirty = true; }
+	void invalidateTileIndex() {
+		tile_index_dirty = true;
+	}
 
 	uint64_t tilecount;
 
