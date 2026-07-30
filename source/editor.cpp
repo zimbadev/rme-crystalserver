@@ -1129,7 +1129,7 @@ void Editor::moveSelection(const Position &offset) {
 	for (Tile* tile : storage) {
 		const Position &old_pos = tile->getPosition();
 		Position new_pos = old_pos - offset;
-		if (new_pos.z < rme::MapMinLayer && new_pos.z > rme::MapMaxLayer) {
+		if (new_pos.z < rme::MapMinLayer || new_pos.z > rme::MapMaxLayer) {
 			delete tile;
 			continue;
 		}

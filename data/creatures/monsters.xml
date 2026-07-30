@@ -599,6 +599,7 @@
 	<monster name="Freed Soul" looktype="294" />
 	<monster name="Freegoiz" looktype="12" lookhead="38" lookbody="114" lookfeet="94" />
 	<monster name="Frenzy" looktype="290" />
+	<monster name="Freshwater Turtle" looktype="197" />
 	<monster name="Frost Dragon" looktype="248" />
 	<monster name="Frost Dragon Hatchling" looktype="283" />
 	<monster name="Frost Flower Asura" looktype="150" lookaddons="3" lookfeet="86" />
@@ -800,6 +801,9 @@
 	<monster name="Infernal Phantom" looktype="1298" lookhead="114" lookbody="80" looklegs="94" lookfeet="78" />
 	<monster name="Infernalist" looktype="130" lookaddons="2" lookhead="78" lookbody="76" looklegs="94" lookfeet="39" />
 	<monster name="Infernatil" looktype="35" />
+	<monster name="Infernoid Blob" looktype="49" />
+	<monster name="Infernoid Hound" looktype="414" />
+	<monster name="Infernoid Soul" looktype="242" />
 	<monster name="Ink Blob" looktype="1064" />
 	<monster name="Ink Splash" looktype="1064" />
 	<monster name="Inkwing" looktype="1850" lookaddons="3" lookhead="19" lookbody="95" looklegs="68" lookfeet="86" />
@@ -884,13 +888,18 @@
 	<monster name="Little Corym Charlatan" looktype="532" lookbody="79" looklegs="80" />
 	<monster name="Lizard Abomination" looktype="364" />
 	<monster name="Lizard Chosen" looktype="344" />
+	<monster name="Lizard Commander" looktype="1930" lookhead="117" lookbody="6" looklegs="11" lookfeet="79" />
 	<monster name="Lizard Dragon Priest" looktype="339" />
+	<monster name="Lizard Executioner" looktype="1929" lookhead="114" lookbody="57" looklegs="75" lookfeet="75" />
+	<monster name="Lizard Henchman" looktype="1927" lookhead="117" lookbody="4" looklegs="56" lookfeet="11" />
 	<monster name="Lizard High Guard" looktype="337" />
 	<monster name="Lizard Legionnaire" looktype="338" />
+	<monster name="Lizard Magician" looktype="1928" lookhead="117" lookbody="4" looklegs="20" lookfeet="57" />
 	<monster name="Lizard Magistratus" looktype="115" />
 	<monster name="Lizard Noble" looktype="115" />
 	<monster name="Lizard Sentinel" looktype="114" />
 	<monster name="Lizard Snakecharmer" looktype="115" />
+	<monster name="Lizard Swordmaster" looktype="1929" lookhead="117" lookbody="4" looklegs="11" lookfeet="6" />
 	<monster name="Lizard Templar" looktype="113" />
 	<monster name="Lizard Zaogun" looktype="343" />
 	<monster name="Lloyd" looktype="940" />
@@ -1197,10 +1206,14 @@
 	<monster name="Pirat Mate" looktype="1346" lookaddons="3" lookbody="95" looklegs="95" lookfeet="113" />
 	<monster name="Pirat Scoundrel" looktype="1346" lookhead="97" lookbody="119" looklegs="80" lookfeet="80" />
 	<monster name="Pirate Buccaneer" looktype="97" />
+	<monster name="Pirate Cook" looktype="96" />
 	<monster name="Pirate Corsair" looktype="98" />
 	<monster name="Pirate Cutthroat" looktype="96" />
 	<monster name="Pirate Ghost" looktype="196" />
+	<monster name="Pirate Gunner" looktype="97" />
 	<monster name="Pirate Marauder" looktype="93" />
+	<monster name="Pirate Navigator" looktype="93" />
+	<monster name="Pirate Quartermaster" looktype="151" lookaddons="2" lookhead="114" lookbody="19" looklegs="23" lookfeet="40" />
 	<monster name="Pirate Skeleton" looktype="195" />
 	<monster name="Pixie" looktype="982" />
 	<monster name="Plagirath" looktype="862" lookaddons="1" lookhead="84" lookbody="62" looklegs="60" lookfeet="79" />
@@ -1339,6 +1352,7 @@
 	<monster name="Schiach" looktype="1162" lookaddons="2" lookbody="10" looklegs="38" lookfeet="57" />
 	<monster name="Scorn of the Emperor" looktype="351" />
 	<monster name="Scorpion" looktype="43" />
+	<monster name="Sea Captain" looktype="98" />
 	<monster name="Sea Serpent" looktype="275" />
 	<monster name="Seacrest Serpent" looktype="675" />
 	<monster name="Seagull" looktype="223" />

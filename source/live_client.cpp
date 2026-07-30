@@ -30,7 +30,8 @@ LiveClient::LiveClient() :
 }
 
 LiveClient::~LiveClient() {
-	//
+	delete editor;
+	editor = nullptr;
 }
 
 bool LiveClient::connect(const std::string &address, uint16_t port) {
@@ -158,7 +159,14 @@ std::string LiveClient::getHostName() const {
 	if (!socket) {
 		return "not connected";
 	}
-	return socket->remote_endpoint().address().to_string();
+	try {
+		if (!socket->is_open()) {
+			return "not connected";
+		}
+		return socket->remote_endpoint().address().to_string();
+	} catch (...) {
+		return "not connected";
+	}
 }
 
 void LiveClient::receiveHeader() {

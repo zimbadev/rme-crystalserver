@@ -50,7 +50,7 @@
 
 BEGIN_EVENT_TABLE(MapCanvas, wxGLCanvas)
 EVT_KEY_DOWN(MapCanvas::OnKeyDown)
-EVT_KEY_DOWN(MapCanvas::OnKeyUp)
+EVT_KEY_UP(MapCanvas::OnKeyUp)
 
 // Mouse events
 EVT_MOTION(MapCanvas::OnMouseMove)
@@ -403,8 +403,8 @@ Position MapCanvas::GetCursorPosition() const {
 
 void MapCanvas::UpdatePositionStatus(int x, int y) {
 
-	x == -1 ? cursor_x : x;
-	y == -1 ? cursor_y : y;
+	x = (x == -1) ? cursor_x : x;
+	y = (y == -1) ? cursor_y : y;
 
 	int map_x, map_y;
 	ScreenToMap(x, y, &map_x, &map_y);

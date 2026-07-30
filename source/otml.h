@@ -468,14 +468,14 @@ inline void OTMLNode::copy(const OTMLNodePtr &node) {
 	setNull(node->isNull());
 	setSource(node->source());
 	clear();
-	for (OTMLNodeList::iterator it = m_children.begin(), end = m_children.end(); it != end; ++it) {
+	for (OTMLNodeList::iterator it = node->m_children.begin(), end = node->m_children.end(); it != end; ++it) {
 		const OTMLNodePtr &child = *it;
 		addChild(child->clone());
 	}
 }
 
 inline void OTMLNode::merge(const OTMLNodePtr &node) {
-	for (OTMLNodeList::iterator it = m_children.begin(), end = m_children.end(); it != end; ++it) {
+	for (OTMLNodeList::iterator it = node->m_children.begin(), end = node->m_children.end(); it != end; ++it) {
 		const OTMLNodePtr &child = *it;
 		addChild(child->clone());
 	}

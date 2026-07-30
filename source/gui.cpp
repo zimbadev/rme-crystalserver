@@ -399,7 +399,7 @@ void GUI::unloadMapWindow() {
 	cdb.SetFullName("monsters.xml");
 	g_monsters.saveToXML(cdb);
 	cdb.SetFullName("npcs.xml");
-	g_monsters.saveToXML(cdb);
+	g_npcs.saveToXML(cdb);
 	g_monsters.clear();
 	g_npcs.clear();
 }

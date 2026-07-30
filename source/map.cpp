@@ -467,6 +467,10 @@ SpawnMonsterList Map::getSpawnMonsterList(const Tile* tile) const {
 	int end_y = position.y + 1;
 
 	while (found != location->getSpawnMonsterCount()) {
+		if (start_x < 0 || start_y < 0 || end_x > rme::MapMaxWidth || end_y > rme::MapMaxHeight) {
+			break;
+		}
+
 		for (int x = start_x; x <= end_x; ++x) {
 			const Tile* start_tile = getTile(x, start_y, position.z);
 			if (start_tile && start_tile->spawnMonster) {
@@ -475,19 +479,6 @@ SpawnMonsterList Map::getSpawnMonsterList(const Tile* tile) const {
 			}
 
 			const Tile* end_tile = getTile(x, end_y, position.z);
-			if (end_tile && end_tile->spawnMonster) {
-				list.push_back(end_tile->spawnMonster);
-				++found;
-			}
-		}
-
-		for (int y = start_y + 1; y < end_y; ++y) {
-			const Tile* start_tile = getTile(start_x, y, position.z);
-			if (start_tile && start_tile->spawnMonster) {
-				list.push_back(start_tile->spawnMonster);
-				++found;
-			}
-			const Tile* end_tile = getTile(end_x, y, position.z);
 			if (end_tile && end_tile->spawnMonster) {
 				list.push_back(end_tile->spawnMonster);
 				++found;
@@ -597,6 +588,10 @@ SpawnNpcList Map::getSpawnNpcList(const Tile* tile) const {
 	int end_y = position.y + 1;
 
 	while (found != location->getSpawnNpcCount()) {
+		if (start_x < 0 || start_y < 0 || end_x > rme::MapMaxWidth || end_y > rme::MapMaxHeight) {
+			break;
+		}
+
 		for (int x = start_x; x <= end_x; ++x) {
 			const Tile* start_tile = getTile(x, start_y, position.z);
 			if (start_tile && start_tile->spawnNpc) {
