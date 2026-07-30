@@ -626,6 +626,7 @@ MainMenuBar::MainMenuBar(MainFrame* frame) :
 	MAKE_ACTION(RANDOMIZE_MAP, wxITEM_NORMAL, OnRandomizeMap);
 	MAKE_ACTION(GOTO_PREVIOUS_POSITION, wxITEM_NORMAL, OnGotoPreviousPosition);
 	MAKE_ACTION(GOTO_POSITION, wxITEM_NORMAL, OnGotoPosition);
+	MAKE_ACTION(GOTO_VALID_POSITION, wxITEM_NORMAL, OnGotoValidPosition);
 	MAKE_ACTION(JUMP_TO_BRUSH, wxITEM_NORMAL, OnJumpToBrush);
 	MAKE_ACTION(JUMP_TO_ITEM_BRUSH, wxITEM_NORMAL, OnJumpToItemBrush);
 
@@ -906,6 +907,7 @@ void MainMenuBar::Update() {
 
 	EnableItem(GOTO_PREVIOUS_POSITION, has_map);
 	EnableItem(GOTO_POSITION, has_map);
+	EnableItem(GOTO_VALID_POSITION, has_map);
 	EnableItem(JUMP_TO_BRUSH, loaded);
 	EnableItem(JUMP_TO_ITEM_BRUSH, loaded);
 
@@ -2134,6 +2136,32 @@ void MainMenuBar::OnGotoPosition(wxCommandEvent &WXUNUSED(event)) {
 	// Display dialog, it also controls the actual jump
 	GotoPositionDialog dlg(frame, *g_gui.GetCurrentEditor());
 	dlg.ShowModal();
+}
+
+void MainMenuBar::OnGotoValidPosition(wxCommandEvent &WXUNUSED(event)) {
+	if (!g_gui.IsEditorOpen()) {
+		return;
+	}
+
+	Editor& editor = *g_gui.GetCurrentEditor();
+	Map& map = editor.getMap();
+
+	Position result;
+	long long count = 0;
+
+	for (MapIterator it = map.begin(); it != map.end(); ++it) {
+		Tile* tile = (*it)->get();
+		if (tile && !tile->isBlocking()) {
+			++count;
+			if (random(count) == 0) {
+				result = tile->getPosition();
+			}
+		}
+	}
+
+	if (count > 0) {
+		g_gui.SetScreenCenterPosition(result);
+	}
 }
 
 void MainMenuBar::OnMapRemoveItems(wxCommandEvent &WXUNUSED(event)) {
