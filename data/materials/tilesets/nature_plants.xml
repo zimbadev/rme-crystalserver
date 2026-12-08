@@ -8,6 +8,74 @@
 			<brush name="swamp plants"/>
 			<brush name="twilight morels"/>
 			<brush name="vase plant"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="195"/>
+			<item id="876"/>
+			<item id="7519"/>
+			<item id="8180"/>
+			<item id="9097"/>
+			<item fromid="9440" toid="9441"/>
+			<item fromid="9443" toid="9444"/>
+			<item id="10195"/>
+			<item id="10748"/>
+			<item fromid="12676" toid="12677"/>
+			<item id="13969"/>
+			<item id="14163"/>
+			<item id="14757"/>
+			<item fromid="15704" toid="15708"/>
+			<item id="15816"/>
+			<item fromid="18521" toid="18532"/>
+			<item fromid="18566" toid="18577"/>
+			<item id="19215"/>
+			<item id="21377"/>
+			<item id="21469"/>
+			<item id="21836"/>
+			<item id="21878"/>
+			<item id="22676"/>
+			<item id="29306"/>
+			<item id="31363"/>
+			<item fromid="36109" toid="36119"/>
+			<item fromid="36863" toid="36864"/>
+			<item fromid="36934" toid="36937"/>
+			<item fromid="38023" toid="38024"/>
+			<item id="38823"/>
+			<item fromid="38829" toid="38830"/>
+			<item fromid="38879" toid="38880"/>
+			<item fromid="39131" toid="39133"/>
+			<item id="39139"/>
+			<item id="39176"/>
+			<item id="39397"/>
+			<item fromid="39550" toid="39552"/>
+			<item id="39555"/>
+			<item id="39558"/>
+			<item id="39560"/>
+			<item fromid="39568" toid="39569"/>
+			<item id="39577"/>
+			<item fromid="40007" toid="40021"/>
+			<item id="40596"/>
+			<item id="40604"/>
+			<item id="42403"/>
+			<item fromid="43036" toid="43053"/>
+			<item id="43296"/>
+			<item id="43374"/>
+			<item id="43551"/>
+			<item fromid="43586" toid="43588"/>
+			<item id="44009"/>
+			<item id="44180"/>
+			<item fromid="44401" toid="44407"/>
+			<item id="44563"/>
+			<item fromid="45594" toid="45605"/>
+			<item id="45658"/>
+			<item fromid="45661" toid="45692"/>
+			<item fromid="46618" toid="46624"/>
+			<item id="48247"/>
+			<item id="48477"/>
+			<item id="48507"/>
+			<item fromid="50144" toid="50145"/>
+			<item fromid="50565" toid="50567"/>
+			<item id="53368"/>
+			<item fromid="53529" toid="53548"/>
+			<item fromid="54484" toid="54495"/>
 		</doodad>
 		<items>
 			<item id="316"/>

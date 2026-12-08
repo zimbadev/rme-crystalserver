@@ -109,6 +109,98 @@
 			<brush name="big sphinx statue"/>
 			<brush name="blue rest lion"/>
 			<brush name="blue stand lion"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="4115"/>
+			<item id="4124"/>
+			<item id="4850"/>
+			<item id="9256"/>
+			<item id="9625"/>
+			<item fromid="11311" toid="11315"/>
+			<item id="11361"/>
+			<item fromid="14074" toid="14075"/>
+			<item id="19217"/>
+			<item id="19379"/>
+			<item fromid="20358" toid="20360"/>
+			<item id="21751"/>
+			<item id="22161"/>
+			<item id="22163"/>
+			<item id="22664"/>
+			<item fromid="25060" toid="25061"/>
+			<item id="25724"/>
+			<item id="28183"/>
+			<item fromid="28199" toid="28201"/>
+			<item id="28460"/>
+			<item id="28516"/>
+			<item id="28539"/>
+			<item fromid="28703" toid="28706"/>
+			<item fromid="28863" toid="28864"/>
+			<item id="28879"/>
+			<item id="34015"/>
+			<item id="34081"/>
+			<item id="34110"/>
+			<item id="36084"/>
+			<item fromid="36094" toid="36096"/>
+			<item fromid="36855" toid="36862"/>
+			<item id="36877"/>
+			<item fromid="36918" toid="36922"/>
+			<item id="36928"/>
+			<item fromid="37232" toid="37239"/>
+			<item id="37334"/>
+			<item id="37399"/>
+			<item id="37409"/>
+			<item fromid="37411" toid="37412"/>
+			<item fromid="38233" toid="38266"/>
+			<item id="38474"/>
+			<item fromid="38537" toid="38613"/>
+			<item id="39003"/>
+			<item id="39537"/>
+			<item id="39549"/>
+			<item id="39570"/>
+			<item id="39696"/>
+			<item fromid="39747" toid="39751"/>
+			<item fromid="42399" toid="42402"/>
+			<item fromid="42714" toid="42715"/>
+			<item fromid="42746" toid="42748"/>
+			<item fromid="43487" toid="43497"/>
+			<item id="43584"/>
+			<item fromid="44336" toid="44347"/>
+			<item fromid="44374" toid="44385"/>
+			<item fromid="44436" toid="44437"/>
+			<item fromid="44625" toid="44635"/>
+			<item fromid="44719" toid="44720"/>
+			<item id="47367"/>
+			<item id="47379"/>
+			<item fromid="48123" toid="48125"/>
+			<item fromid="49404" toid="49418"/>
+			<item fromid="49600" toid="49632"/>
+			<item fromid="49845" toid="49849"/>
+			<item fromid="49970" toid="49978"/>
+			<item fromid="50228" toid="50232"/>
+			<item fromid="50242" toid="50245"/>
+			<item id="51488"/>
+			<item id="51492"/>
+			<item fromid="51698" toid="51701"/>
+			<item fromid="51885" toid="51886"/>
+			<item fromid="51963" toid="51972"/>
+			<item id="52582"/>
+			<item fromid="52736" toid="52737"/>
+			<item id="52741"/>
+			<item fromid="52786" toid="52787"/>
+			<item fromid="53067" toid="53070"/>
+			<item id="53439"/>
+			<item fromid="53525" toid="53528"/>
+			<item fromid="53591" toid="53592"/>
+			<item fromid="53638" toid="53639"/>
+			<item fromid="53747" toid="53749"/>
+			<item fromid="53821" toid="53822"/>
+			<item id="54027"/>
+			<item id="54475"/>
+			<item id="54567"/>
+			<item id="54606"/>
+			<item fromid="54641" toid="54645"/>
+			<item id="54683"/>
+			<item fromid="54711" toid="54716"/>
+			<item id="54751"/>
 		</doodad>
 		<items>
 			<item fromid="746" toid="751"/>

@@ -60,6 +60,21 @@
 			<brush name="small venore magic carpet sign"/>
 			<brush name="small venore steamboat sign"/>
 			<brush name="small venore mine cart sign"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="22873"/>
+			<item id="23548"/>
+			<item fromid="25727" toid="25728"/>
+			<item fromid="31668" toid="31669"/>
+			<item fromid="34550" toid="34561"/>
+			<item fromid="36828" toid="36831"/>
+			<item fromid="36852" toid="36854"/>
+			<item fromid="36870" toid="36873"/>
+			<item fromid="39822" toid="39823"/>
+			<item id="44679"/>
+			<item fromid="50246" toid="50247"/>
+			<item id="50901"/>
+			<item fromid="52793" toid="52795"/>
+			<item id="52837"/>
 		</doodad>
 	</tileset>
 </materials>

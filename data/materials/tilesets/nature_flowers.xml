@@ -10,6 +10,34 @@
 			<brush name="flowers (white)"/>
 			<brush name="flowers (white hanging)"/>
 			<brush name="sunflowers"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="324"/>
+			<item id="20132"/>
+			<item fromid="21388" toid="21389"/>
+			<item fromid="34404" toid="34407"/>
+			<item fromid="34412" toid="34439"/>
+			<item fromid="34589" toid="34594"/>
+			<item id="36812"/>
+			<item fromid="38025" toid="38028"/>
+			<item id="38226"/>
+			<item fromid="38228" toid="38232"/>
+			<item fromid="38290" toid="38294"/>
+			<item id="38641"/>
+			<item id="38644"/>
+			<item fromid="38647" toid="38648"/>
+			<item fromid="38849" toid="38850"/>
+			<item fromid="39140" toid="39141"/>
+			<item id="39239"/>
+			<item id="39573"/>
+			<item fromid="39579" toid="39582"/>
+			<item fromid="43290" toid="43293"/>
+			<item id="48238"/>
+			<item fromid="50862" toid="50867"/>
+			<item fromid="50872" toid="50875"/>
+			<item fromid="52875" toid="52882"/>
+			<item fromid="52894" toid="52897"/>
+			<item fromid="53549" toid="53553"/>
+			<item fromid="53570" toid="53571"/>
 		</doodad>
 		<items>
 			<item fromid="3654" toid="3657"/>

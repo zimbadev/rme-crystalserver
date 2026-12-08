@@ -2,6 +2,39 @@
 	<tileset name="Kitchen">
 		<items>
 			<item fromid="2880" toid="2884"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="6106"/>
+			<item id="7244"/>
+			<item id="8758"/>
+			<item id="8761"/>
+			<item id="8763"/>
+			<item id="9845"/>
+			<item id="10477"/>
+			<item id="11333"/>
+			<item id="11347"/>
+			<item id="12175"/>
+			<item id="12572"/>
+			<item id="12804"/>
+			<item id="17671"/>
+			<item id="19075"/>
+			<item id="20190"/>
+			<item id="21184"/>
+			<item id="21187"/>
+			<item id="21876"/>
+			<item id="21945"/>
+			<item fromid="31284" toid="31287"/>
+			<item fromid="34440" toid="34457"/>
+			<item id="36601"/>
+			<item id="38826"/>
+			<item fromid="39114" toid="39115"/>
+			<item id="39532"/>
+			<item id="43891"/>
+			<item id="44432"/>
+			<item id="44435"/>
+			<item id="52745"/>
+			<item id="52785"/>
+			<item id="52789"/>
+			<item id="53493"/>
 		</items>
 	</tileset>
 </materials>

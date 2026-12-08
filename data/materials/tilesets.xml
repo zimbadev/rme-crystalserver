@@ -100,4 +100,6 @@
 	<include file="tilesets/weapons_sword.xml"/>
 	<include file="tilesets/weapons_wand_and_rod.xml"/>
 	<include file="tilesets/writeables.xml"/>
+	<include file="tilesets/moonsilver.xml"/>
+	<include file="tilesets/weapons_fist.xml"/>
 </materials>

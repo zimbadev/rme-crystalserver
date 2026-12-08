@@ -4,6 +4,14 @@
 			<item fromid="3147" toid="3203"/>
 			<item id="8091"/>
 			<item fromid="11603" toid="11650"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="17112"/>
+			<item fromid="17511" toid="17512"/>
+			<item fromid="21351" toid="21352"/>
+			<item id="21432"/>
+			<item id="21434"/>
+			<item id="25059"/>
+			<item fromid="52657" toid="52661"/>
 		</items>
 	</tileset>
 </materials>

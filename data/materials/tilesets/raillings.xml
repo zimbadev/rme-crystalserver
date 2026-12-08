@@ -50,5 +50,35 @@
 			<brush name="earth elf railing"/>
 			<brush name="snow elf railing"/>
 		</terrain>
+		<raw>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item fromid="8033" toid="8034"/>
+			<item id="8554"/>
+			<item id="18029"/>
+			<item id="20942"/>
+			<item id="20944"/>
+			<item id="20946"/>
+			<item id="20948"/>
+			<item fromid="34595" toid="34604"/>
+			<item id="36977"/>
+			<item fromid="37249" toid="37255"/>
+			<item fromid="37955" toid="37960"/>
+			<item fromid="37992" toid="37994"/>
+			<item fromid="38403" toid="38430"/>
+			<item fromid="38833" toid="38838"/>
+			<item id="38845"/>
+			<item id="39811"/>
+			<item fromid="42313" toid="42314"/>
+			<item fromid="44312" toid="44315"/>
+			<item fromid="44328" toid="44335"/>
+			<item id="44718"/>
+			<item id="48191"/>
+			<item fromid="51897" toid="51901"/>
+			<item fromid="52907" toid="52959"/>
+			<item fromid="53318" toid="53327"/>
+			<item fromid="54125" toid="54127"/>
+			<item fromid="54139" toid="54141"/>
+			<item fromid="54322" toid="54323"/>
+		</raw>
 	</tileset>
 </materials>

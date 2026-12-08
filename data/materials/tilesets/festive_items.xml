@@ -37,6 +37,9 @@
 			<item fromid="30200" toid="30214"/>
 			<item fromid="30255" toid="30271"/>
 			<item fromid="30315" toid="30316"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item fromid="37473" toid="37495"/>
+			<item fromid="44290" toid="44299"/>
 		</items>
 	</tileset>
 </materials>

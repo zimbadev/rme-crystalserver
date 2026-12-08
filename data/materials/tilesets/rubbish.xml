@@ -4,6 +4,29 @@
 			<item id="2892"/>
 			<item id="2894"/>
 			<item id="4849"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="398"/>
+			<item id="6266"/>
+			<item id="7180"/>
+			<item id="7349"/>
+			<item id="9159"/>
+			<item id="9442"/>
+			<item id="9445"/>
+			<item id="12604"/>
+			<item fromid="20185" toid="20186"/>
+			<item fromid="20320" toid="20322"/>
+			<item fromid="20791" toid="20793"/>
+			<item fromid="20956" toid="20959"/>
+			<item id="21426"/>
+			<item fromid="34489" toid="34490"/>
+			<item fromid="34495" toid="34496"/>
+			<item fromid="34498" toid="34503"/>
+			<item fromid="34571" toid="34577"/>
+			<item fromid="34796" toid="34839"/>
+			<item id="35503"/>
+			<item fromid="36745" toid="36746"/>
+			<item id="48235"/>
+			<item fromid="51136" toid="51146"/>
 		</items>
 	</tileset>
 </materials>

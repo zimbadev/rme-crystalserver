@@ -349,6 +349,69 @@
 			<brush name="mysterious paint"/>
 			<brush name="paint of a map"/>
 			<brush name="mysterious paint"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="6498"/>
+			<item id="8741"/>
+			<item fromid="12404" toid="12405"/>
+			<item id="12412"/>
+			<item id="12518"/>
+			<item id="14670"/>
+			<item fromid="14675" toid="14680"/>
+			<item fromid="16180" toid="16181"/>
+			<item id="19080"/>
+			<item id="19393"/>
+			<item id="25773"/>
+			<item id="30613"/>
+			<item fromid="35018" toid="35025"/>
+			<item fromid="35161" toid="35162"/>
+			<item fromid="35655" toid="35672"/>
+			<item fromid="35943" toid="35944"/>
+			<item fromid="36506" toid="36519"/>
+			<item fromid="36915" toid="36917"/>
+			<item fromid="37534" toid="37535"/>
+			<item fromid="37537" toid="37539"/>
+			<item fromid="37543" toid="37546"/>
+			<item fromid="37580" toid="37582"/>
+			<item id="37702"/>
+			<item fromid="38529" toid="38536"/>
+			<item fromid="38623" toid="38626"/>
+			<item fromid="42299" toid="42300"/>
+			<item fromid="42344" toid="42345"/>
+			<item fromid="43022" toid="43029"/>
+			<item id="43699"/>
+			<item id="43728"/>
+			<item id="43741"/>
+			<item fromid="44028" toid="44029"/>
+			<item id="44090"/>
+			<item fromid="44111" toid="44113"/>
+			<item id="44287"/>
+			<item id="44516"/>
+			<item id="44567"/>
+			<item fromid="45350" toid="45351"/>
+			<item fromid="45524" toid="45525"/>
+			<item fromid="48459" toid="48460"/>
+			<item fromid="48464" toid="48466"/>
+			<item id="48518"/>
+			<item id="49261"/>
+			<item fromid="50686" toid="50691"/>
+			<item fromid="51104" toid="51107"/>
+			<item id="51628"/>
+			<item fromid="51749" toid="51750"/>
+			<item fromid="52596" toid="52599"/>
+			<item fromid="53193" toid="53196"/>
+			<item fromid="53417" toid="53418"/>
+			<item fromid="53471" toid="53476"/>
+			<item id="54096"/>
+			<item fromid="54106" toid="54118"/>
+			<item fromid="54134" toid="54135"/>
+			<item id="54142"/>
+			<item fromid="54377" toid="54385"/>
+			<item fromid="54476" toid="54477"/>
+			<item id="54503"/>
+			<item fromid="54508" toid="54509"/>
+			<item fromid="54553" toid="54556"/>
+			<item id="54622"/>
+			<item fromid="54701" toid="54706"/>
 		</doodad>
 		<raw>
 			<!-- Light Sources -->

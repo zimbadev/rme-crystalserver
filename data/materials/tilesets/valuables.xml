@@ -27,6 +27,76 @@
 			<item id="31265"/>
 			<item fromid="32622" toid="32626"/>
 			<item fromid="32769" toid="32771"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="4061"/>
+			<item id="5014"/>
+			<item id="8192"/>
+			<item id="9606"/>
+			<item id="10217"/>
+			<item fromid="10341" toid="10344"/>
+			<item id="12736"/>
+			<item id="14112"/>
+			<item id="14172"/>
+			<item fromid="14671" toid="14673"/>
+			<item id="14682"/>
+			<item id="14759"/>
+			<item id="15698"/>
+			<item id="16102"/>
+			<item fromid="16119" toid="16129"/>
+			<item fromid="16165" toid="16166"/>
+			<item id="16279"/>
+			<item fromid="19082" toid="19083"/>
+			<item fromid="19151" toid="19152"/>
+			<item fromid="19154" toid="19156"/>
+			<item id="21383"/>
+			<item id="21507"/>
+			<item id="23487"/>
+			<item id="24949"/>
+			<item id="27488"/>
+			<item fromid="35578" toid="35581"/>
+			<item id="35595"/>
+			<item id="36706"/>
+			<item id="36827"/>
+			<item id="36833"/>
+			<item fromid="36835" toid="36836"/>
+			<item id="36938"/>
+			<item fromid="37002" toid="37003"/>
+			<item id="37058"/>
+			<item id="37060"/>
+			<item id="37317"/>
+			<item fromid="37397" toid="37398"/>
+			<item id="37410"/>
+			<item id="37605"/>
+			<item id="38649"/>
+			<item id="38843"/>
+			<item fromid="39036" toid="39040"/>
+			<item fromid="39134" toid="39135"/>
+			<item fromid="39544" toid="39545"/>
+			<item id="39861"/>
+			<item fromid="43510" toid="43511"/>
+			<item id="43517"/>
+			<item id="43895"/>
+			<item id="43901"/>
+			<item fromid="43946" toid="43950"/>
+			<item id="44048"/>
+			<item id="44179"/>
+			<item id="44558"/>
+			<item fromid="44602" toid="44613"/>
+			<item fromid="44750" toid="44754"/>
+			<item fromid="48249" toid="48250"/>
+			<item id="49176"/>
+			<item fromid="49272" toid="49273"/>
+			<item fromid="49371" toid="49373"/>
+			<item id="50051"/>
+			<item id="50053"/>
+			<item fromid="51314" toid="51319"/>
+			<item id="51468"/>
+			<item fromid="51588" toid="51589"/>
+			<item id="51895"/>
+			<item fromid="53633" toid="53637"/>
+			<item id="53695"/>
+			<item id="54266"/>
+			<item id="54651"/>
 		</items>
 	</tileset>
 </materials>

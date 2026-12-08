@@ -51,6 +51,15 @@
 			<item fromid="29971" toid="29974"/>
 			<item id="30336"/>
 			<item fromid="32775" toid="32785"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="19247"/>
+			<item fromid="39123" toid="39126"/>
+			<item fromid="48131" toid="48177"/>
+			<item fromid="48471" toid="48473"/>
+			<item fromid="53809" toid="53818"/>
+			<item fromid="54257" toid="54260"/>
+			<item fromid="54516" toid="54529"/>
+			<item fromid="54664" toid="54665"/>
 		</doodad>
 	</tileset>
 </materials>

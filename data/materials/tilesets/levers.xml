@@ -5,6 +5,19 @@
 			<item fromid="2772" toid="2773"/>
 			<item fromid="8911" toid="8914"/>
 			<item fromid="30408" toid="30415"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="12808"/>
+			<item fromid="23369" toid="23372"/>
+			<item id="27260"/>
+			<item fromid="27848" toid="27849"/>
+			<item fromid="36603" toid="36604"/>
+			<item fromid="36709" toid="36710"/>
+			<item id="36832"/>
+			<item fromid="39511" toid="39512"/>
+			<item id="39814"/>
+			<item id="39825"/>
+			<item fromid="44529" toid="44530"/>
+			<item fromid="44756" toid="44757"/>
 		</doodad>
 	</tileset>
 </materials>

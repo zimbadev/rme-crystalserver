@@ -55,6 +55,41 @@
 			<item fromid="29988" toid="29990"/>
 			<item fromid="31209" toid="31216"/>
 			<item fromid="31223" toid="31226"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="5669"/>
+			<item id="9590"/>
+			<item id="12424"/>
+			<item id="12745"/>
+			<item fromid="14762" toid="14763"/>
+			<item id="19087"/>
+			<item id="20055"/>
+			<item fromid="22158" toid="22159"/>
+			<item id="22626"/>
+			<item id="22682"/>
+			<item id="29349"/>
+			<item id="31374"/>
+			<item fromid="35977" toid="35978"/>
+			<item fromid="35980" toid="35995"/>
+			<item fromid="36101" toid="36104"/>
+			<item id="37335"/>
+			<item fromid="37337" toid="37342"/>
+			<item id="37621"/>
+			<item id="38757"/>
+			<item id="38822"/>
+			<item id="40600"/>
+			<item fromid="42086" toid="42087"/>
+			<item fromid="43804" toid="43812"/>
+			<item id="43918"/>
+			<item id="44044"/>
+			<item fromid="48243" toid="48246"/>
+			<item fromid="49427" toid="49436"/>
+			<item id="51321"/>
+			<item fromid="51385" toid="51388"/>
+			<item id="51470"/>
+			<item id="51526"/>
+			<item fromid="52339" toid="52342"/>
+			<item fromid="52362" toid="52439"/>
+			<item id="53412"/>
 		</raw>
 	</tileset>
 </materials>

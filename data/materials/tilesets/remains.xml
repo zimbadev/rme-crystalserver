@@ -2,6 +2,16 @@
 	<tileset name="Remains">
 		<items>
 			<item id="5687"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="4996"/>
+			<item id="9180"/>
+			<item id="12506"/>
+			<item id="19076"/>
+			<item id="20129"/>
+			<item id="20131"/>
+			<item id="21937"/>
+			<item id="21946"/>
+			<item id="25777"/>
 		</items>
 	</tileset>
 </materials>

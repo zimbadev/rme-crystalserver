@@ -2,6 +2,30 @@
 	<tileset name="Constructions">
 		<doodad>
 			<brush name="monster nest"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item fromid="7994" toid="7995"/>
+			<item id="15709"/>
+			<item id="15831"/>
+			<item id="17228"/>
+			<item id="17515"/>
+			<item id="22683"/>
+			<item id="22689"/>
+			<item id="23571"/>
+			<item fromid="34562" toid="34570"/>
+			<item fromid="37115" toid="37159"/>
+			<item id="37272"/>
+			<item fromid="38754" toid="38755"/>
+			<item id="39143"/>
+			<item id="39542"/>
+			<item fromid="44308" toid="44311"/>
+			<item fromid="44351" toid="44352"/>
+			<item id="49944"/>
+			<item id="49946"/>
+			<item id="49952"/>
+			<item fromid="51668" toid="51672"/>
+			<item fromid="52760" toid="52763"/>
+			<item fromid="52768" toid="52770"/>
+			<item fromid="53678" toid="53681"/>
 		</doodad>
 		<items>
 			<item fromid="19209" toid="19210"/>

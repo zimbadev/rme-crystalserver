@@ -3,6 +3,16 @@
 		<raw>
 			<item fromid="19405" toid="19408"/>
 			<item fromid="19411" toid="19412"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="8145"/>
+			<item fromid="13138" toid="13139"/>
+			<item id="13141"/>
+			<item fromid="13145" toid="13146"/>
+			<item id="13148"/>
+			<item fromid="37951" toid="37954"/>
+			<item id="44010"/>
+			<item fromid="49726" toid="49727"/>
+			<item fromid="49853" toid="49855"/>
 		</raw>
 	</tileset>
 </materials>

@@ -19,6 +19,15 @@
 			<item id="2698"/>
 			<item id="21152"/>
 			<item fromid="21190" toid="21191"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="10140"/>
+			<item fromid="12414" toid="12415"/>
+			<item fromid="21335" toid="21336"/>
+			<item id="39947"/>
+			<item fromid="42075" toid="42082"/>
+			<item id="43989"/>
+			<item id="44725"/>
+			<item id="48180"/>
 		</doodad>
 		<raw>
 			<item id="2886"/>

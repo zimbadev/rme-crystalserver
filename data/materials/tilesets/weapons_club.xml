@@ -59,6 +59,19 @@
 			<item id="34086"/>
 			<item id="34087"/>
 			<item id="34254"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="9376"/>
+			<item id="35514"/>
+			<item fromid="36659" toid="36660"/>
+			<item id="39157"/>
+			<item fromid="43866" toid="43867"/>
+			<item fromid="43872" toid="43873"/>
+			<item id="47370"/>
+			<item id="47376"/>
+			<item fromid="49525" toid="49526"/>
+			<item fromid="49870" toid="49875"/>
+			<item id="52334"/>
+			<item fromid="53215" toid="53218"/>
 		</items>
 	</tileset>
 </materials>

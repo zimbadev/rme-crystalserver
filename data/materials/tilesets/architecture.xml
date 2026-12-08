@@ -217,6 +217,34 @@
 			<!-- pilar messy archt -->
 			<item id="33182"/>
 			<!-- pilar cracked archt -->
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="8739"/>
+			<item id="9141"/>
+			<item id="12870"/>
+			<item id="12872"/>
+			<item fromid="12874" toid="12877"/>
+			<item fromid="12906" toid="12907"/>
+			<item fromid="13182" toid="13183"/>
+			<item fromid="14064" toid="14065"/>
+			<item id="14171"/>
+			<item fromid="17807" toid="17808"/>
+			<item fromid="17832" toid="17833"/>
+			<item fromid="20245" toid="20246"/>
+			<item id="21387"/>
+			<item id="23735"/>
+			<item fromid="27354" toid="27357"/>
+			<item fromid="34635" toid="34646"/>
+			<item fromid="35046" toid="35047"/>
+			<item id="37275"/>
+			<item fromid="37400" toid="37405"/>
+			<item fromid="38758" toid="38821"/>
+			<item fromid="39870" toid="39877"/>
+			<item id="43738"/>
+			<item id="43930"/>
+			<item fromid="44614" toid="44618"/>
+			<item id="51655"/>
+			<item fromid="52898" toid="52901"/>
+			<item fromid="53502" toid="53512"/>
 		</raw>
 	</tileset>
 </materials>

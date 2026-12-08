@@ -1,0 +1,16 @@
+<materials>
+	<tileset name="Weapons - Fist">
+		<items>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item fromid="50157" toid="50171"/>
+			<item id="50176"/>
+			<item fromid="50181" toid="50183"/>
+			<item id="50239"/>
+			<item fromid="50250" toid="50253"/>
+			<item fromid="50270" toid="50273"/>
+			<item id="51119"/>
+			<item id="52335"/>
+			<item fromid="53223" toid="53224"/>
+		</items>
+	</tileset>
+</materials>

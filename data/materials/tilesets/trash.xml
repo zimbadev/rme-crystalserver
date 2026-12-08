@@ -18,6 +18,11 @@
 			<brush name="all trash"/>
 			<brush name="bottles"/>
 			<item fromid="27309" toid="27318"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item fromid="4809" toid="4814"/>
+			<item id="8716"/>
+			<item id="16300"/>
+			<item id="43903"/>
 		</doodad>
 	</tileset>
 </materials>

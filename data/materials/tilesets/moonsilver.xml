@@ -1,0 +1,26 @@
+<materials>
+	<tileset name="Moonsilver">
+		<doodad_and_raw>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item fromid="53207" toid="53233"/>
+			<item fromid="53343" toid="53355"/>
+			<item fromid="53477" toid="53489"/>
+			<item fromid="53492" toid="53493"/>
+			<item id="53515"/>
+			<item fromid="53563" toid="53569"/>
+			<item fromid="53593" toid="53608"/>
+			<item fromid="53640" toid="53643"/>
+			<item id="53695"/>
+			<item fromid="54198" toid="54222"/>
+			<item id="54229"/>
+			<item id="54235"/>
+			<item fromid="54237" toid="54252"/>
+			<item id="54267"/>
+			<item fromid="54369" toid="54372"/>
+			<item fromid="54446" toid="54456"/>
+			<item fromid="54553" toid="54556"/>
+			<item id="54565"/>
+			<item fromid="54709" toid="54710"/>
+		</doodad_and_raw>
+	</tileset>
+</materials>

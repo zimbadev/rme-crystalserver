@@ -41,6 +41,43 @@
 		</items>
 		<items>
 			<brush name="toolbox"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="3211"/>
+			<item fromid="7883" toid="7884"/>
+			<item id="7889"/>
+			<item fromid="7894" toid="7895"/>
+			<item id="9114"/>
+			<item id="9306"/>
+			<item fromid="9594" toid="9599"/>
+			<item id="12077"/>
+			<item id="12557"/>
+			<item id="15689"/>
+			<item id="17722"/>
+			<item id="19249"/>
+			<item fromid="20356" toid="20357"/>
+			<item id="21217"/>
+			<item id="22074"/>
+			<item id="23722"/>
+			<item id="31613"/>
+			<item id="31615"/>
+			<item id="31913"/>
+			<item fromid="31924" toid="31925"/>
+			<item fromid="35279" toid="35290"/>
+			<item fromid="36543" toid="36545"/>
+			<item fromid="36599" toid="36600"/>
+			<item id="36605"/>
+			<item id="36715"/>
+			<item id="36981"/>
+			<item id="37313"/>
+			<item id="39578"/>
+			<item fromid="39697" toid="39698"/>
+			<item id="40522"/>
+			<item fromid="44065" toid="44067"/>
+			<item id="44433"/>
+			<item fromid="46627" toid="46628"/>
+			<item fromid="50293" toid="50295"/>
+			<item id="52759"/>
+			<item fromid="53843" toid="53853"/>
 		</items>
 	</tileset>
 </materials>

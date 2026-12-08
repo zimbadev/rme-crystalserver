@@ -53,6 +53,8 @@
 			<item fromid="18621" toid="18625"/>
 			<item id="18629"/>
 			<item fromid="19784" toid="19789"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="614"/>
 		</raw>
 	</tileset>
 </materials>

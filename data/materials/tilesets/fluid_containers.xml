@@ -12,6 +12,12 @@
 
 			<item fromid="31296" toid="31297"/>
 			<item id="31350"/>
+			<!-- Auto-synced by tools/sync_rme_items.py -->
+			<item id="22642"/>
+			<item fromid="39108" toid="39113"/>
+			<item fromid="39854" toid="39856"/>
+			<item id="39858"/>
+			<item id="39860"/>
 		</items>
 	</tileset>
 </materials>
